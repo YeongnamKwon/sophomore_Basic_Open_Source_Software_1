@@ -10,7 +10,7 @@ GitHub를 활용한 협업 및 프로젝트 관리 방법을 학습하였습니�
 
 ---
 
-## 📌 Course Overview
+## 📌 Overview
 
 - Git 기반 버전 관리 학습
 - GitHub 원격 저장소 활용
@@ -73,10 +73,8 @@ GitHub를 활용한 협업 및 프로젝트 관리 방법을 학습하였습니�
 Basic_Open_Source_Software/
 ├─ README.md
 ├─ Git_Practice/
-├─ Branch_Practice/
 ├─ GitHub_Practice/
-├─ Portfolio/
-└─ Tetris_Project/
+└─ Project
 ```
 
 ---
@@ -89,17 +87,6 @@ Basic_Open_Source_Software/
 - Markdown 문서 작성 능력 향상
 - GitHub Pages 기반 포트폴리오 제작 경험
 - VS Code GUI 기반 Git 활용 경험
-
----
-
-## 🔥 Difference From Other Projects
-
-단순 Git 명령어 학습뿐만 아니라  
-실제 GitHub Repository 관리와 협업 과정을 직접 실습하였습니다.
-
-또한 GitHub Pages를 활용하여  
-포트폴리오 사이트 및 블로그 제작까지 경험하며  
-실무 중심의 Git/GitHub 활용 방법을 학습하였습니다.
 
 ---
 
