@@ -74,7 +74,7 @@ Basic_Open_Source_Software/
 ├─ README.md
 ├─ Git_Practice/
 ├─ GitHub_Practice/
-└─ Project
+└─ Project/
 ```
 
 ---
