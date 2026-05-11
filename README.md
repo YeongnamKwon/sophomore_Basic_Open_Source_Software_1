@@ -72,8 +72,7 @@ GitHub를 활용한 협업 및 프로젝트 관리 방법을 학습하였습니�
 ```txt
 Basic_Open_Source_Software/
 ├─ README.md
-├─ Git_Practice/
-├─ GitHub_Practice/
+├─ Git & GitHub_Practice/
 └─ Project/
 ```
 
